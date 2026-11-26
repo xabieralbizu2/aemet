@@ -1,0 +1,9 @@
+[project]
+name = "aemet"
+version = "0.1.0"
+description = "Práctica #2 - Requests + AEMET: climatología diaria de octubre de 2019 en Madrid, Ciudad Universitaria"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.32",
+]
